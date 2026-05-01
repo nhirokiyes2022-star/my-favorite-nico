@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>My Favorite Site</title>
+
+<style>
+body{
+  background:#f5f7fb;
+  font-family:Arial;
+  text-align:center;
+}
+
+.container{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.card{
+  background:white;
+  width:250px;
+  margin:20px;
+  padding:15px;
+  border-radius:20px;
+  box-shadow:0 0 10px rgba(0,0,0,0.15);
+  text-align:center;
+}
+
+img{
+  width:200px;
+  border-radius:15px;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>🌈 My Favorite Site 🌈</h1>
+<p>私の好きなものを紹介するサイトです♡</p>
+
+<div class="container">
+
+  <div class="card">
+    <h2>LANA</h2>
+    <img src="images/lana.jpg">
+    <p>大好きなラッパー♡</p>
+  </div>
+
+  <div class="card">
+    <h2>Mrs. GREEN APPLE</h2>
+    <img src="images/mrs.jpg">
+    <p>元気になれる曲がいっぱい！</p>
+  </div>
+
+  <div class="card">
+    <h2>HANA</h2>
+    <img src="images/hana.jpg">
+    <p>歌声が大好き！</p>
+  </div>
+
+  <div class="card">
+    <h2>クレヨンしんちゃん</h2>
+    <img src="images/shinchan.jpg">
+    <p>面白くて感動できるアニメ！</p>
+  </div>
+
+  <div class="card">
+    <h2>つーさん & ゆっぴ</h2>
+    <img src="images/youtuber.jpg">
+    <p>動画が面白くて大好き！</p>
+  </div>
+
+</div>
+
+</body>
+</html>
